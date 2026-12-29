@@ -12,7 +12,6 @@ const SITES: { zone: string; hosts: string[] }[] = [
   { zone: "37a17b39eadb7c48665db2b3412508be", hosts: ["klimaantrag.de"] },
   { zone: "992032bce8ff1bca9cae1ebd0e02e6b0", hosts: ["faxoff.app"] },
   { zone: "663a93b0043d762c7540f392cf0cf41d", hosts: ["repoguide.dev"] },
-  { zone: "750d9cf58d0fc76a8b8f06cf1cf74b53", hosts: ["hyphal.dev", "www.hyphal.dev"] },
   { zone: "cdb90ed215ab36e030ed712340ce1d8d", hosts: ["mosqai.xyz"] },
   { zone: "91181afd6fab9bde948ebab258fdf1b7", hosts: ["flowgeo.io"] },
   { zone: "2f7a72c5792eaaf76f7cbf468f5c4fd3", hosts: ["fodo.info"] },

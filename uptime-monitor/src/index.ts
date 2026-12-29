@@ -4,7 +4,6 @@ const ALERT_FROM = { email: "alerts@yoavschneider.dev", name: "Uptime Monitor" }
 const SITES = [
   "https://flowgeo.io",
   "https://fodo.info",
-  "https://hyphal.dev",
   "https://klimaantrag.de",
   "https://mosqai.xyz",
   "https://repoguide.dev",
