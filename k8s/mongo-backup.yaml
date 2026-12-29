@@ -44,7 +44,7 @@ spec:
                 - { name: backup, mountPath: /backup }
           containers:
             - name: upload
-              image: amazon/aws-cli:2.17.62
+              image: amazon/aws-cli:2.44.9
               command: ["sh", "-c", "aws --endpoint-url \"$R2_ENDPOINT\" s3 cp /backup/ s3://$R2_BUCKET/repoguide/ --recursive --exclude '*' --include 'repoguide-*' && aws --endpoint-url \"$R2_ENDPOINT\" s3 cp /backup/ s3://$R2_BUCKET/klimaantrag/ --recursive --exclude '*' --include 'klimaantrag-*' && aws --endpoint-url \"$R2_ENDPOINT\" s3 cp /backup/ s3://$R2_BUCKET/savon/ --recursive --exclude '*' --include 'savon-*'"]
               envFrom:
                 - secretRef: { name: r2-credentials }
@@ -93,7 +93,7 @@ spec:
                 - { name: backup, mountPath: /backup }
           containers:
             - name: upload
-              image: amazon/aws-cli:2.17.62
+              image: amazon/aws-cli:2.44.9
               command: ["sh", "-c", "aws --endpoint-url \"$R2_ENDPOINT\" s3 cp /backup/ s3://$R2_BUCKET/db-risk-factor/ --recursive --exclude '*' --include 'db-risk-factor-*' && aws --endpoint-url \"$R2_ENDPOINT\" s3 cp /backup/ s3://$R2_BUCKET/tell/ --recursive --exclude '*' --include 'tell-*' && aws --endpoint-url \"$R2_ENDPOINT\" s3 cp /backup/ s3://$R2_BUCKET/frisk/ --recursive --exclude '*' --include 'frisk-*'"]
               envFrom:
                 - secretRef: { name: r2-credentials }
